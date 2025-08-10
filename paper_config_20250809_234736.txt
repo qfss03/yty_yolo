@@ -1,0 +1,26 @@
+实验平台配置信息
+==================================================
+
+论文描述：
+本实验平台使用 Windows 11 操作系统，搭载 32 vCPU AuthenticAMD，主频为 2.50 GHz。显卡采用 NVIDIA GeForce RTX 4060 Laptop GPU，显存容量为 8GB。PyTorch 框架采用 2.7.1+cu118 版本，CUDA 版本为 11.8，Python 版本为 3.12。网络未使用预训练权重，同时所有实验使用相同环境及统一的超参数，图像大小设置为 640×640，epoch 设置为 300，Batch size 设置为 16。
+
+详细配置：
+操作系统: Windows 11
+处理器: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+CPU核心数: 32 vCPU
+CPU频率: 2.50 GHz
+内存: 15.7 GB
+显卡: NVIDIA GeForce RTX 4060 Laptop GPU
+显存: 8GB
+PyTorch版本: 2.7.1+cu118
+CUDA版本: 11.8
+Python版本: 3.12
+cuDNN版本: 90100
+
+训练配置:
+图像大小: 640×640
+训练轮数: 300 epochs
+批处理大小: 16
+预训练权重: 未使用
+
+生成时间: 2025年08月09日 23:47:36
